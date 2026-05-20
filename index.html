@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sweet Crumbs Bakery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Header and navigation -->
+    <header class="site-header">
+      <a class="logo" href="#home" aria-label="Sweet Crumbs home">
+        <span class="logo-icon">SC</span>
+        <span>Sweet Crumbs</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#gallery">Cake Gallery</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-button" href="#order">Order Form</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Home page / hero section -->
+      <section id="home" class="hero section">
+        <div class="hero-text reveal">
+          <p class="eyebrow">Freshly baked daily</p>
+          <h1>Dark, dreamy cakes with a pink little heart.</h1>
+          <p>
+            Sweet Crumbs creates custom celebration cakes, cupcakes, cookies,
+            and dessert boxes for birthdays, weddings, and cozy weekend treats.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#order">Order a custom cake</a>
+            <a class="button ghost" href="#gallery">View cake gallery</a>
+          </div>
+        </div>
+
+        <div class="hero-card reveal">
+          <img
+            src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=80"
+            alt="Chocolate cake with pink decoration"
+          />
+          <div class="hero-badge">
+            <strong>25%</strong>
+            <span>off first party order</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Image slider -->
+      <section class="slider-section section" aria-label="Featured bakery items">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Signature treats</p>
+          <h2>Today in the cake case</h2>
+        </div>
+
+        <div class="slider reveal">
+          <button class="slider-button prev" id="prevSlide" type="button" aria-label="Previous slide">
+            &lt;
+          </button>
+
+          <div class="slide active">
+            <img
+              src="https://images.unsplash.com/photo-1464195244916-405fa0a82545?auto=format&fit=crop&w=1200&q=80"
+              alt="Pink berry cake"
+            />
+            <div class="slide-text">
+              <h3>Berry Blush Cake</h3>
+              <p>Vanilla sponge, raspberry cream, and soft pink frosting.</p>
+            </div>
+          </div>
+
+          <div class="slide">
+            <img
+              src="https://images.unsplash.com/photo-1586985289688-ca3cf47d3e6e?auto=format&fit=crop&w=1200&q=80"
+              alt="Chocolate cupcakes"
+            />
+            <div class="slide-text">
+              <h3>Midnight Cupcakes</h3>
+              <p>Dark chocolate cupcakes with silky strawberry buttercream.</p>
+            </div>
+          </div>
+
+          <div class="slide">
+            <img
+              src="https://images.unsplash.com/photo-1602351447937-745cb720612f?auto=format&fit=crop&w=1200&q=80"
+              alt="Decorated celebration cake"
+            />
+            <div class="slide-text">
+              <h3>Custom Celebration Cake</h3>
+              <p>Made to match your theme, colors, size, and flavor.</p>
+            </div>
+          </div>
+
+          <button class="slider-button next" id="nextSlide" type="button" aria-label="Next slide">
+            &gt;
+          </button>
+        </div>
+
+        <div class="slider-dots" id="sliderDots" aria-label="Slider dots"></div>
+      </section>
+
+      <!-- Cake Gallery page -->
+      <section id="gallery" class="gallery section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Cake Gallery</p>
+          <h2>Small treats, big smiles</h2>
+        </div>
+
+        <div class="gallery-grid">
+          <article class="cake-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1562440499-64c9a111f713?auto=format&fit=crop&w=800&q=80"
+              alt="Chocolate layer cake"
+            />
+            <h3>Chocolate Velvet</h3>
+            <p>Rich cocoa layers with glossy ganache.</p>
+          </article>
+
+          <article class="cake-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=800&q=80"
+              alt="Pink donuts"
+            />
+            <h3>Pink Glaze Donuts</h3>
+            <p>Soft rings dipped in strawberry glaze.</p>
+          </article>
+
+          <article class="cake-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1525640788966-69bdb028aaee?auto=format&fit=crop&w=800&q=80"
+              alt="Cupcakes with frosting"
+            />
+            <h3>Party Cupcakes</h3>
+            <p>Colorful boxes for birthdays and office treats.</p>
+          </article>
+
+          <article class="cake-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=800&q=80"
+              alt="Macarons"
+            />
+            <h3>Macaron Gift Box</h3>
+            <p>Pretty bites in rose, vanilla, and chocolate.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- About page -->
+      <section id="about" class="about section">
+        <div class="about-image reveal">
+          <img
+            src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
+            alt="Baker preparing desserts"
+          />
+        </div>
+        <div class="about-text reveal">
+          <p class="eyebrow">About Sweet Crumbs</p>
+          <h2>Baked with patience, packed with personality.</h2>
+          <p>
+            We are a small-batch bakery focused on beautiful cakes, balanced
+            flavors, and friendly service. Every order is baked fresh and
+            decorated by hand.
+          </p>
+          <div class="stats">
+            <div>
+              <strong>8+</strong>
+              <span>cake flavors</span>
+            </div>
+            <div>
+              <strong>500+</strong>
+              <span>happy orders</span>
+            </div>
+            <div>
+              <strong>24h</strong>
+              <span>pickup notice</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Customer reviews -->
+      <section class="reviews section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Customer reviews</p>
+          <h2>Loved by dessert people</h2>
+        </div>
+
+        <div class="review-grid">
+          <article class="review-card reveal">
+            <p>"The chocolate cake was moist, gorgeous, and vanished in ten minutes."</p>
+            <strong>- Aisha R.</strong>
+          </article>
+          <article class="review-card reveal">
+            <p>"They matched our party theme perfectly. The pink frosting was beautiful."</p>
+            <strong>- Maya K.</strong>
+          </article>
+          <article class="review-card reveal">
+            <p>"Beginner-friendly ordering, quick reply, and the cupcakes were dreamy."</p>
+            <strong>- Daniel P.</strong>
+          </article>
+        </div>
+      </section>
+
+      <!-- Order Form page -->
+      <section id="order" class="order section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Order Form</p>
+          <h2>Build your custom cake</h2>
+        </div>
+
+        <form class="order-form reveal" id="orderForm">
+          <div class="form-row">
+            <label>
+              Full name
+              <input type="text" name="name" placeholder="Your name" required />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" placeholder="you@example.com" required />
+            </label>
+          </div>
+
+          <div class="form-row">
+            <label>
+              Cake flavor
+              <select name="flavor" required>
+                <option value="">Choose flavor</option>
+                <option>Chocolate Fudge</option>
+                <option>Vanilla Berry</option>
+                <option>Red Velvet</option>
+                <option>Strawberry Cream</option>
+              </select>
+            </label>
+            <label>
+              Cake size
+              <select name="size" required>
+                <option value="">Choose size</option>
+                <option>6 inch</option>
+                <option>8 inch</option>
+                <option>10 inch</option>
+                <option>Two tier</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="form-row">
+            <label>
+              Pickup date
+              <input type="date" name="date" required />
+            </label>
+            <label>
+              Theme color
+              <input type="text" name="theme" placeholder="Pink, black, gold..." />
+            </label>
+          </div>
+
+          <label>
+            Special message
+            <textarea name="message" rows="4" placeholder="Tell us the occasion, design idea, and cake message."></textarea>
+          </label>
+
+          <button class="button primary" type="submit">Send order request</button>
+          <p class="form-message" id="formMessage" role="status"></p>
+        </form>
+      </section>
+
+      <!-- Contact page -->
+      <section id="contact" class="contact section">
+        <div class="contact-card reveal">
+          <p class="eyebrow">Contact</p>
+          <h2>Visit or message us</h2>
+          <p>14 Rose Street, Dessert Lane</p>
+          <p>hello@sweetcrumbs.test</p>
+          <p>+1 555 014 2026</p>
+        </div>
+        <div class="contact-card reveal">
+          <p class="eyebrow">Hours</p>
+          <h2>Bakery timing</h2>
+          <p>Monday - Friday: 9 AM - 7 PM</p>
+          <p>Saturday: 10 AM - 8 PM</p>
+          <p>Sunday: Custom pickups only</p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer with social media icons -->
+    <footer class="site-footer">
+      <p>Sweet Crumbs Bakery</p>
+      <div class="social-links" aria-label="Social media links">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Facebook">FB</a>
+        <a href="#" aria-label="Pinterest">PT</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
